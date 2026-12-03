@@ -1,0 +1,41 @@
+{
+  "success.md": {
+    "problems": [],
+    "lines": {
+      "Coinlayer": 7,
+      "0x": 8,
+      "1inch": 9
+    }
+  },
+  "failure_bad_auth.md": {
+    "problems": [
+      "BAD_AUTH",
+      "AUTH_NOT_BACKTICKED"
+    ]
+  },
+  "failure_bad_cors.md": {
+    "problems": [
+      "BAD_CORS"
+    ]
+  },
+  "failure_missing_entry.md": {
+    "problems": [
+      "MISSING_ENTRY"
+    ]
+  },
+  "failure_missing_column.md": {
+    "problems": [
+      "BAD_COLUMNS"
+    ]
+  },
+  "failure_api_suffix.md": {
+    "problems": [
+      "TITLE_ENDS_WITH_API"
+    ]
+  },
+  "failure_long_description.md": {
+    "problems": [
+      "DESC_TOO_LONG"
+    ]
+  }
+}

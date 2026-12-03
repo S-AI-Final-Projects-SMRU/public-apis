@@ -1,0 +1,6 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39",
+  "tools": "standard library only (argparse, re, json, urllib, http.server)",
+  "git": "git version 2.43.0"
+}

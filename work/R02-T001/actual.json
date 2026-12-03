@@ -1,0 +1,127 @@
+{
+  "success.md": {
+    "problems": [],
+    "lines": {
+      "Coinlayer": 7,
+      "0x": 8,
+      "1inch": 9
+    },
+    "exit_code": 0
+  },
+  "failure_bad_auth.md": {
+    "problems": [
+      "AUTH_NOT_BACKTICKED",
+      "BAD_AUTH"
+    ],
+    "lines": {
+      "Coinlayer": 7,
+      "0x": 8,
+      "1inch": 9
+    },
+    "exit_code": 1
+  },
+  "failure_bad_cors.md": {
+    "problems": [
+      "BAD_CORS"
+    ],
+    "lines": {
+      "Coinlayer": 7,
+      "0x": 8,
+      "1inch": 9
+    },
+    "exit_code": 1
+  },
+  "failure_missing_entry.md": {
+    "problems": [
+      "MISSING_ENTRY"
+    ],
+    "lines": {
+      "Coinlayer": 7,
+      "0x": 8,
+      "1inch": null
+    },
+    "exit_code": 1
+  },
+  "failure_missing_column.md": {
+    "problems": [
+      "BAD_COLUMNS"
+    ],
+    "lines": {
+      "Coinlayer": 7,
+      "0x": 8,
+      "1inch": 9
+    },
+    "exit_code": 1
+  },
+  "failure_api_suffix.md": {
+    "problems": [
+      "TITLE_ENDS_WITH_API"
+    ],
+    "lines": {
+      "Coinlayer": 7,
+      "0x": 8,
+      "1inch": 9
+    },
+    "exit_code": 1
+  },
+  "failure_long_description.md": {
+    "problems": [
+      "DESC_TOO_LONG"
+    ],
+    "lines": {
+      "Coinlayer": 7,
+      "0x": 8,
+      "1inch": 9
+    },
+    "exit_code": 1
+  },
+  "README.md": {
+    "entries": [
+      {
+        "expected_name": "Coinlayer",
+        "line": 562,
+        "category": "Cryptocurrency",
+        "problems": [],
+        "name": "Coinlayer",
+        "url": "https://coinlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+        "description": "Real-time Crypto Currency Exchange Rates",
+        "auth": "`apiKey`",
+        "https": "Yes",
+        "cors": "Unknown"
+      },
+      {
+        "expected_name": "0x",
+        "line": 563,
+        "category": "Cryptocurrency",
+        "problems": [],
+        "name": "0x",
+        "url": "https://docs.0x.org/",
+        "description": "API for querying token and pool stats across various liquidity pools",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
+      },
+      {
+        "expected_name": "1inch",
+        "line": 564,
+        "category": "Cryptocurrency",
+        "problems": [],
+        "name": "1inch",
+        "url": "https://business.1inch.com/portal/documentation",
+        "description": "API for querying decentralize exchange",
+        "auth": "`apiKey`",
+        "https": "Yes",
+        "cors": "Unknown"
+      }
+    ],
+    "warnings": [
+      "ORDER: line 562 'COINLAYER' is out of alphabetical order (previous: None, next: 0X)",
+      "ORDER: line 563 '0X' is out of alphabetical order (previous: COINLAYER, next: 1INCH)"
+    ]
+  },
+  "live_function": {
+    "ok": 200,
+    "missing": 404,
+    "refused_error": true
+  }
+}
