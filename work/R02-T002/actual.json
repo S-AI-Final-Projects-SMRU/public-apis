@@ -1,0 +1,355 @@
+{
+  "finance_success.md": {
+    "problems": [],
+    "lines": {
+      "Marketstack": 11,
+      "Aletheia": 12,
+      "Alpaca": 13
+    },
+    "notes": [
+      "Marketstack: URL also appears on README line(s) [6], outside the Finance section; those rows are ignored (input is scoped to Finance)."
+    ],
+    "exit_code": 0
+  },
+  "failure_missing_entry.md": {
+    "problems": [
+      "MISSING_ENTRY"
+    ],
+    "lines": {
+      "Marketstack": 11,
+      "Aletheia": 12,
+      "Alpaca": null
+    },
+    "notes": [
+      "Marketstack: URL also appears on README line(s) [6], outside the Finance section; those rows are ignored (input is scoped to Finance)."
+    ],
+    "exit_code": 1
+  },
+  "failure_missing_column.md": {
+    "problems": [
+      "BAD_COLUMNS"
+    ],
+    "lines": {
+      "Marketstack": 11,
+      "Aletheia": 12,
+      "Alpaca": 13
+    },
+    "notes": [
+      "Marketstack: URL also appears on README line(s) [6], outside the Finance section; those rows are ignored (input is scoped to Finance)."
+    ],
+    "exit_code": 1
+  },
+  "failure_extra_filled_column.md": {
+    "problems": [
+      "BAD_COLUMNS"
+    ],
+    "lines": {
+      "Marketstack": 11,
+      "Aletheia": 12,
+      "Alpaca": 13
+    },
+    "notes": [
+      "Marketstack: URL also appears on README line(s) [6], outside the Finance section; those rows are ignored (input is scoped to Finance)."
+    ],
+    "exit_code": 1
+  },
+  "failure_https_mismatch.md": {
+    "problems": [
+      "HTTPS_COLUMN_MISMATCH"
+    ],
+    "lines": {
+      "Marketstack": 11,
+      "Aletheia": 12,
+      "Alpaca": 13
+    },
+    "notes": [
+      "Marketstack: URL also appears on README line(s) [6], outside the Finance section; those rows are ignored (input is scoped to Finance)."
+    ],
+    "exit_code": 1
+  },
+  "failure_duplicate_in_finance.md": {
+    "problems": [
+      "DUPLICATE_IN_SECTION"
+    ],
+    "lines": {
+      "Marketstack": 11,
+      "Aletheia": 12,
+      "Alpaca": 13
+    },
+    "notes": [
+      "Marketstack: URL also appears on README line(s) [6], outside the Finance section; those rows are ignored (input is scoped to Finance)."
+    ],
+    "exit_code": 1
+  },
+  "scenario:ok_no_redirect": {
+    "outcome": "OK",
+    "final_url": "https://a.test/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "scenario:moved_permanent": {
+    "outcome": "MOVED",
+    "final_url": "https://b.test/new",
+    "hops": 1,
+    "permanent": true,
+    "requests": 2
+  },
+  "scenario:moved_temporary": {
+    "outcome": "MOVED",
+    "final_url": "https://b.test/tmp",
+    "hops": 1,
+    "permanent": false,
+    "requests": 2
+  },
+  "scenario:moved_two_hops_mixed": {
+    "outcome": "MOVED",
+    "final_url": "https://c.test/y",
+    "hops": 2,
+    "permanent": false,
+    "requests": 3
+  },
+  "scenario:relative_location": {
+    "outcome": "MOVED",
+    "final_url": "https://a.test/new",
+    "hops": 1,
+    "permanent": true,
+    "requests": 2
+  },
+  "scenario:loop_two_urls": {
+    "outcome": "LOOP",
+    "final_url": "https://a.test/",
+    "hops": 1,
+    "permanent": false,
+    "requests": 2
+  },
+  "scenario:loop_self_redirect": {
+    "outcome": "LOOP",
+    "final_url": "https://a.test/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "scenario:too_many_redirects": {
+    "outcome": "TOO_MANY_REDIRECTS",
+    "final_url": "https://a.test/5",
+    "hops": 5,
+    "permanent": false,
+    "requests": 6
+  },
+  "scenario:transient_503": {
+    "outcome": "TRANSIENT",
+    "final_url": "https://a.test/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "scenario:transient_429": {
+    "outcome": "TRANSIENT",
+    "final_url": "https://a.test/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "scenario:transient_timeout": {
+    "outcome": "TRANSIENT",
+    "final_url": "https://a.test/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "scenario:transient_after_redirect": {
+    "outcome": "TRANSIENT",
+    "final_url": "https://b.test/",
+    "hops": 1,
+    "permanent": true,
+    "requests": 2
+  },
+  "scenario:login_redirect": {
+    "outcome": "LOGIN_WALL",
+    "final_url": "https://a.test/users/sign-in?next=/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "scenario:login_401": {
+    "outcome": "LOGIN_WALL",
+    "final_url": "https://a.test/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "scenario:forbidden_403": {
+    "outcome": "BLOCKED",
+    "final_url": "https://a.test/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "scenario:not_found_404": {
+    "outcome": "BROKEN",
+    "final_url": "https://a.test/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "scenario:redirect_without_location": {
+    "outcome": "BROKEN",
+    "final_url": "https://a.test/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "scenario:budget_exhausted": {
+    "outcome": "BUDGET_EXHAUSTED",
+    "final_url": "https://a.test/2",
+    "hops": 1,
+    "permanent": false,
+    "requests": 2
+  },
+  "local:/ok": {
+    "outcome": "OK",
+    "final_url": "http://127.0.0.1:50740/ok",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "local:/moved": {
+    "outcome": "MOVED",
+    "final_url": "http://127.0.0.1:50740/ok",
+    "hops": 1,
+    "permanent": true,
+    "requests": 2
+  },
+  "local:/temp": {
+    "outcome": "MOVED",
+    "final_url": "http://127.0.0.1:50740/ok",
+    "hops": 1,
+    "permanent": false,
+    "requests": 2
+  },
+  "local:/rel": {
+    "outcome": "MOVED",
+    "final_url": "http://127.0.0.1:50740/ok",
+    "hops": 1,
+    "permanent": true,
+    "requests": 2
+  },
+  "local:/loop1": {
+    "outcome": "LOOP",
+    "final_url": "http://127.0.0.1:50740/loop1",
+    "hops": 1,
+    "permanent": false,
+    "requests": 2
+  },
+  "local:/chain/0": {
+    "outcome": "TOO_MANY_REDIRECTS",
+    "final_url": "http://127.0.0.1:50740/chain/5",
+    "hops": 5,
+    "permanent": false,
+    "requests": 6
+  },
+  "local:/flaky": {
+    "outcome": "TRANSIENT",
+    "final_url": "http://127.0.0.1:50740/flaky",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "local:/rate": {
+    "outcome": "TRANSIENT",
+    "final_url": "http://127.0.0.1:50740/rate",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "local:/slow": {
+    "outcome": "TRANSIENT",
+    "final_url": "http://127.0.0.1:50740/slow",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "local:/wall": {
+    "outcome": "LOGIN_WALL",
+    "final_url": "http://127.0.0.1:50740/account/login?next=/",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "local:/unauth": {
+    "outcome": "LOGIN_WALL",
+    "final_url": "http://127.0.0.1:50740/unauth",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "local:/blocked": {
+    "outcome": "BLOCKED",
+    "final_url": "http://127.0.0.1:50740/blocked",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "local:/gone": {
+    "outcome": "BROKEN",
+    "final_url": "http://127.0.0.1:50740/gone",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "local:/nolocation": {
+    "outcome": "BROKEN",
+    "final_url": "http://127.0.0.1:50740/nolocation",
+    "hops": 0,
+    "permanent": false,
+    "requests": 1
+  },
+  "local:budget": {
+    "outcome": "BUDGET_EXHAUSTED",
+    "used": 2
+  },
+  "README.md": {
+    "entries": [
+      {
+        "expected_name": "Marketstack",
+        "line": 1258,
+        "category": "Finance",
+        "name": "Marketstack",
+        "url": "https://marketstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+        "description": "Real-Time, Intraday & Historical Market Data API",
+        "auth": "`apiKey`",
+        "https": "Yes",
+        "cors": "Unknown",
+        "problems": []
+      },
+      {
+        "expected_name": "Aletheia",
+        "line": 1260,
+        "category": "Finance",
+        "name": "Aletheia",
+        "url": "https://aletheiaapi.com/",
+        "description": "Insider trading data, earnings call analysis, financial statements, and more",
+        "auth": "`apiKey`",
+        "https": "Yes",
+        "cors": "Yes",
+        "problems": []
+      },
+      {
+        "expected_name": "Alpaca",
+        "line": 1261,
+        "category": "Finance",
+        "name": "Alpaca",
+        "url": "https://docs.alpaca.markets/us/docs/about-market-data-api",
+        "description": "Realtime and historical market data on all US equities and ETFs",
+        "auth": "`apiKey`",
+        "https": "Yes",
+        "cors": "Yes",
+        "problems": []
+      }
+    ],
+    "notes": [
+      "Marketstack: URL also appears on README line(s) [46], outside the Finance section; those rows are ignored (input is scoped to Finance)."
+    ]
+  }
+}
