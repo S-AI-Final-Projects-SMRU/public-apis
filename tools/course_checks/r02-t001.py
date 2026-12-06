@@ -63,10 +63,22 @@ LIVE_MAX_WORKERS = 2
 
 # --------------------------------------------------------------------------- parsing
 
+def is_fence(line):
+    """A fenced code block starts/ends with a line beginning with three backticks."""
+    return line.lstrip().startswith("```")
+
+
 def find_section(lines, category):
-    """Return (start, end) indexes of the `### category` section (end exclusive)."""
+    """Return (start, end) indexes of the `### category` section (end exclusive).
+    Headings inside fenced code blocks are ignored."""
     start = None
+    in_fence = False
     for i, line in enumerate(lines):
+        if is_fence(line):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
         if line.startswith("### "):
             if start is not None:
                 return start, i
@@ -119,25 +131,33 @@ def check_entry(cells):
     return problems
 
 
-def parse_readme(readme_path):
-    """Parse the selected entries and return a report dict."""
+def parse_readme(readme_path, selected=None):
+    """Parse the selected entries and return a report dict.
+    `selected` (list of (name, url)) overrides SELECTED; used by the fixtures."""
+    selected = selected or SELECTED
     lines = Path(readme_path).read_text(encoding="utf-8").splitlines()
     start, end = find_section(lines, CATEGORY)
     report = {"readme": str(readme_path), "category": CATEGORY, "entries": [], "warnings": []}
     if start is None:
         report["entries"] = [
-            {"expected_name": n, "url": u, "problems": ["MISSING_CATEGORY"]} for n, u in SELECTED
+            {"expected_name": n, "url": u, "problems": ["MISSING_CATEGORY"]} for n, u in selected
         ]
         return report
 
     # Every table row in the category: (line_number, cells)
     rows = []
+    in_fence = False
     for i in range(start + 1, end):
         line = lines[i]
+        if is_fence(line):          # skip everything between the opening and closing fence
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
         if line.startswith("|") and not line.startswith("|:") and not line.startswith("|--"):
             rows.append((i + 1, split_row(line)))
 
-    for expected_name, url in SELECTED:
+    for expected_name, url in selected:
         hits = [(n, c) for n, c in rows if c and LINK_RE.match(c[0]) and LINK_RE.match(c[0]).group(2) == url]
         if not hits:
             report["entries"].append({"expected_name": expected_name, "url": url,
@@ -228,7 +248,8 @@ def self_test():
 
     # 1. Offline fixtures: success + failure cases
     for fixture, exp in expected.items():
-        report = parse_readme(FIXTURE_DIR / fixture)
+        selected = [tuple(x) for x in exp["selected"]] if "selected" in exp else None
+        report = parse_readme(FIXTURE_DIR / fixture, selected)
         got_problems = sorted({p for e in report["entries"] for p in e["problems"]})
         got_lines = {e["expected_name"]: e.get("line") for e in report["entries"]}
         actual[fixture] = {"problems": got_problems, "lines": got_lines}
@@ -237,9 +258,19 @@ def self_test():
         if "lines" in exp:
             expect(f"[{fixture}] line numbers", got_lines == exp["lines"],
                    f"expected {exp['lines']}, got {got_lines}")
+        by_name = {e["expected_name"]: e for e in report["entries"]}
+        for name, want in exp.get("fields", {}).items():       # e.g. the URL must keep its #fragment
+            for key, value in want.items():
+                expect(f"[{fixture}] {name}.{key}", by_name[name].get(key) == value,
+                       f"expected {value!r}, got {by_name[name].get(key)!r}")
+        for bad_line in exp.get("not_lines", []):               # rows inside ``` blocks must not be reported
+            expect(f"[{fixture}] fenced line {bad_line} not reported",
+                   all(e.get("line") != bad_line for e in report["entries"]))
         # exit code of the real command line must match
-        proc = subprocess.run([sys.executable, str(SCRIPT), "--readme", str(FIXTURE_DIR / fixture)],
-                              capture_output=True, text=True)
+        cmd = [sys.executable, str(SCRIPT), "--readme", str(FIXTURE_DIR / fixture)]
+        for name, url in (selected or []):
+            cmd += ["--entry", f"{name}={url}"]
+        proc = subprocess.run(cmd, capture_output=True, text=True)
         expect(f"[{fixture}] exit code", proc.returncode == (1 if exp["problems"] else 0),
                f"got {proc.returncode}")
         actual[fixture]["exit_code"] = proc.returncode
@@ -312,6 +343,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--readme", default=str(DEFAULT_README), help="README file to check")
     parser.add_argument("--json", action="store_true", help="print the report as JSON")
+    parser.add_argument("--entry", action="append", default=[], metavar="NAME=URL",
+                        help="override the selected entries (used by the fixtures); repeatable")
     parser.add_argument("--live", action="store_true", help="also request each URL (timeout, 2 workers)")
     parser.add_argument("--self-test", action="store_true", help="run offline tests and save evidence")
     args = parser.parse_args()
@@ -319,7 +352,8 @@ def main():
     if args.self_test:
         return self_test()
 
-    report = parse_readme(args.readme)
+    selected = [tuple(e.partition("=")[0::2]) for e in args.entry] or None
+    report = parse_readme(args.readme, selected)
     if args.live:
         run_live(report)
     if args.json:

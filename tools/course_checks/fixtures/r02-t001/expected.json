@@ -37,5 +37,63 @@
     "problems": [
       "DESC_TOO_LONG"
     ]
+  },
+  "success_fenced_block.md": {
+    "problems": [],
+    "lines": {
+      "Coinlayer": 11,
+      "0x": 12,
+      "1inch": 13
+    },
+    "not_lines": [
+      9,
+      16
+    ],
+    "fields": {
+      "Coinlayer": {
+        "description": "Real-time Crypto Currency Exchange Rates",
+        "auth": "`apiKey`",
+        "https": "Yes",
+        "cors": "Unknown"
+      },
+      "1inch": {
+        "description": "API for querying decentralize exchange"
+      }
+    }
+  },
+  "failure_only_in_fence.md": {
+    "problems": [
+      "MISSING_ENTRY"
+    ],
+    "not_lines": [
+      8,
+      9,
+      10
+    ]
+  },
+  "success_fragment.md": {
+    "problems": [],
+    "selected": [
+      [
+        "Example Docs",
+        "https://example.com/docs#section"
+      ],
+      [
+        "Example Guide",
+        "https://example.com/guide?x=1#part-2"
+      ]
+    ],
+    "lines": {
+      "Example Docs": 7,
+      "Example Guide": 8
+    },
+    "fields": {
+      "Example Docs": {
+        "url": "https://example.com/docs#section"
+      },
+      "Example Guide": {
+        "url": "https://example.com/guide?x=1#part-2"
+      }
+    }
   }
 }

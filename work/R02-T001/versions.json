@@ -1,6 +1,6 @@
 {
-  "python": "3.12.3",
-  "platform": "Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39",
+  "python": "3.14.7",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
   "tools": "standard library only (argparse, re, json, urllib, http.server)",
-  "git": "git version 2.43.0"
+  "git": "git version 2.54.0 (Apple Git-157)"
 }

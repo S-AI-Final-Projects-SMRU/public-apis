@@ -75,6 +75,34 @@
     },
     "exit_code": 1
   },
+  "success_fenced_block.md": {
+    "problems": [],
+    "lines": {
+      "Coinlayer": 11,
+      "0x": 12,
+      "1inch": 13
+    },
+    "exit_code": 0
+  },
+  "failure_only_in_fence.md": {
+    "problems": [
+      "MISSING_ENTRY"
+    ],
+    "lines": {
+      "Coinlayer": null,
+      "0x": null,
+      "1inch": null
+    },
+    "exit_code": 1
+  },
+  "success_fragment.md": {
+    "problems": [],
+    "lines": {
+      "Example Docs": 7,
+      "Example Guide": 8
+    },
+    "exit_code": 0
+  },
   "README.md": {
     "entries": [
       {
