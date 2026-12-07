@@ -1,0 +1,191 @@
+{
+  "success_no_duplicates.md": {
+    "problems": [],
+    "lines": {
+      "Azure DevOps Health": 7,
+      "Bitrise": 8,
+      "Buddy": 9
+    },
+    "groups": [],
+    "proposals": [],
+    "related_pages": 0,
+    "notes": 0,
+    "exit_code": 0
+  },
+  "failure_exact_duplicate.md": {
+    "problems": [],
+    "lines": {
+      "Azure DevOps Health": 7,
+      "Bitrise": 8,
+      "Buddy": 9
+    },
+    "groups": [
+      {
+        "kind": "EXACT",
+        "lines": [
+          8,
+          13
+        ]
+      }
+    ],
+    "proposals": [
+      [
+        8,
+        13
+      ]
+    ],
+    "related_pages": 0,
+    "notes": 0,
+    "exit_code": 1
+  },
+  "failure_normalized_duplicate.md": {
+    "problems": [],
+    "lines": {
+      "Azure DevOps Health": 7,
+      "Bitrise": 8,
+      "Buddy": 9
+    },
+    "groups": [
+      {
+        "kind": "NORMALIZED",
+        "lines": [
+          8,
+          14
+        ]
+      },
+      {
+        "kind": "NORMALIZED",
+        "lines": [
+          9,
+          13
+        ]
+      },
+      {
+        "kind": "NORMALIZED",
+        "lines": [
+          15,
+          16
+        ]
+      }
+    ],
+    "proposals": [
+      [
+        8,
+        14
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "related_pages": 0,
+    "notes": 0,
+    "exit_code": 1
+  },
+  "success_distinct_query_fragment.md": {
+    "problems": [],
+    "lines": {
+      "Docs A": 7,
+      "Docs B": 8,
+      "Report 1": 9,
+      "Report 2": 10
+    },
+    "groups": [],
+    "proposals": [],
+    "related_pages": 3,
+    "notes": 0,
+    "exit_code": 0
+  },
+  "success_fenced_duplicate.md": {
+    "problems": [],
+    "lines": {
+      "Azure DevOps Health": 11,
+      "Bitrise": 12,
+      "Buddy": 13
+    },
+    "groups": [],
+    "proposals": [],
+    "related_pages": 0,
+    "notes": 0,
+    "exit_code": 0
+  },
+  "success_cross_section_note.md": {
+    "problems": [],
+    "lines": {
+      "Azure DevOps Health": 7,
+      "Bitrise": 8,
+      "Buddy": 9
+    },
+    "groups": [],
+    "proposals": [],
+    "related_pages": 0,
+    "notes": 1,
+    "exit_code": 0
+  },
+  "failure_missing_entry.md": {
+    "problems": [
+      "MISSING_ENTRY"
+    ],
+    "lines": {
+      "Azure DevOps Health": 7,
+      "Bitrise": 8,
+      "Buddy": null
+    },
+    "groups": [],
+    "proposals": [],
+    "related_pages": 0,
+    "notes": 0,
+    "exit_code": 1
+  },
+  "failure_bad_columns.md": {
+    "problems": [
+      "BAD_COLUMNS"
+    ],
+    "lines": {
+      "Azure DevOps Health": 7,
+      "Bitrise": 8,
+      "Buddy": 9
+    },
+    "groups": [],
+    "proposals": [],
+    "related_pages": 0,
+    "notes": 0,
+    "exit_code": 1
+  },
+  "live_failure:http_404": {
+    "proposals": 0,
+    "live_results": 3
+  },
+  "live_failure:timeout": {
+    "proposals": 0,
+    "live_results": 3
+  },
+  "live_failure:http_503": {
+    "proposals": 0,
+    "live_results": 3
+  },
+  "local:/ok": 200,
+  "local:/gone": 404,
+  "local:/moved": 301,
+  "local:/slow": "TimeoutError: timed out",
+  "README.md": {
+    "problems": [],
+    "lines": {
+      "Azure DevOps Health": 549,
+      "Bitrise": 550,
+      "Buddy": 551
+    },
+    "groups": [],
+    "proposals": [],
+    "related_pages": 0,
+    "notes": 0,
+    "warnings": [
+      "HTTPS_COLUMN_MISMATCH: line 549 Azure DevOps Health: URL scheme is https but the HTTPS column says 'No' (informational)"
+    ],
+    "note_text": []
+  }
+}
