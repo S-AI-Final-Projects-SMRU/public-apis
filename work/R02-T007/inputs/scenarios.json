@@ -1,0 +1,153 @@
+{
+  "success_head_200": {
+    "responses": {
+      "HEAD": {
+        "status": 200,
+        "error": null
+      }
+    },
+    "expect": {
+      "label": "SUCCESS",
+      "method": "HEAD",
+      "removal": "NONE"
+    }
+  },
+  "success_get_after_405": {
+    "responses": {
+      "HEAD": {
+        "status": 405,
+        "error": null
+      },
+      "GET": {
+        "status": 200,
+        "error": null
+      }
+    },
+    "expect": {
+      "label": "SUCCESS",
+      "method": "GET",
+      "removal": "NONE"
+    }
+  },
+  "missing_404": {
+    "responses": {
+      "HEAD": {
+        "status": 404,
+        "error": null
+      }
+    },
+    "expect": {
+      "label": "MISSING_RESOURCE",
+      "method": "HEAD",
+      "removal": "CANDIDATE: manual confirmation required before any removal"
+    }
+  },
+  "missing_410_after_405": {
+    "responses": {
+      "HEAD": {
+        "status": 405,
+        "error": null
+      },
+      "GET": {
+        "status": 410,
+        "error": null
+      }
+    },
+    "expect": {
+      "label": "MISSING_RESOURCE",
+      "method": "GET",
+      "removal": "CANDIDATE: manual confirmation required before any removal"
+    }
+  },
+  "forbidden_403": {
+    "responses": {
+      "HEAD": {
+        "status": 403,
+        "error": null
+      }
+    },
+    "expect": {
+      "label": "FORBIDDEN",
+      "method": "HEAD",
+      "removal": "NONE"
+    }
+  },
+  "rate_limited_429": {
+    "responses": {
+      "HEAD": {
+        "status": 429,
+        "error": null
+      }
+    },
+    "expect": {
+      "label": "RATE_LIMITED",
+      "method": "HEAD",
+      "removal": "NONE"
+    }
+  },
+  "server_503": {
+    "responses": {
+      "HEAD": {
+        "status": 503,
+        "error": null
+      }
+    },
+    "expect": {
+      "label": "SERVER_ERROR",
+      "method": "HEAD",
+      "removal": "NONE"
+    }
+  },
+  "timeout": {
+    "responses": {
+      "HEAD": {
+        "status": null,
+        "error": "TimeoutError: timed out"
+      }
+    },
+    "expect": {
+      "label": "TIMEOUT",
+      "method": "HEAD",
+      "removal": "NONE"
+    }
+  },
+  "dns_failure": {
+    "responses": {
+      "HEAD": {
+        "status": null,
+        "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+      }
+    },
+    "expect": {
+      "label": "DNS_FAILURE",
+      "method": "HEAD",
+      "removal": "NONE"
+    }
+  },
+  "connection_refused": {
+    "responses": {
+      "HEAD": {
+        "status": null,
+        "error": "ConnectionRefusedError: [Errno 111] Connection refused"
+      }
+    },
+    "expect": {
+      "label": "CONNECTION_ERROR",
+      "method": "HEAD",
+      "removal": "NONE"
+    }
+  },
+  "unexpected_418": {
+    "responses": {
+      "HEAD": {
+        "status": 418,
+        "error": null
+      }
+    },
+    "expect": {
+      "label": "UNEXPECTED_STATUS",
+      "method": "HEAD",
+      "removal": "NONE"
+    }
+  }
+}
