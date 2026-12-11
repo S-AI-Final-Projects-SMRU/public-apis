@@ -1,0 +1,12 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-6.18.44-fc-v1523-x86_64-with-glibc2.39",
+  "tools": "standard library only (argparse, re, json, urllib, http.server, hashlib)",
+  "git": "git version 2.43.0",
+  "network_during_offline_tests": "disabled by design: fetch_status is replaced by a function that fails if called",
+  "limits": {
+    "live_timeout_seconds": 10,
+    "concurrency": 1,
+    "live_entries": 3
+  }
+}
