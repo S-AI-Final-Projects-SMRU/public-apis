@@ -1,0 +1,77 @@
+{
+  "success_ordered.md": {
+    "readme": "success_ordered.md",
+    "problems": [],
+    "malformed": [],
+    "heading_problems": [],
+    "proposals": [],
+    "ordered_after_proposals": true,
+    "lines": {
+      "apilayer languagelayer": 9,
+      "Aylien Text Analysis": 10,
+      "Code Detection": 12
+    }
+  },
+  "failure_out_of_order.md": {
+    "readme": "failure_out_of_order.md",
+    "exit": 1,
+    "problems": [],
+    "malformed": [],
+    "heading_problems": [],
+    "proposals": [
+      [
+        "Code Detection",
+        "Detect Language"
+      ]
+    ],
+    "ordered_after_proposals": true
+  },
+  "failure_malformed_rows.md": {
+    "readme": "failure_malformed_rows.md",
+    "exit": 1,
+    "problems": [],
+    "heading_problems": [],
+    "proposals": [],
+    "malformed": [
+      "15:BAD_COLUMNS",
+      "16:BAD_TITLE_SYNTAX"
+    ]
+  },
+  "failure_bad_url.md": {
+    "readme": "failure_bad_url.md",
+    "exit": 1,
+    "problems": [
+      "Aylien Text Analysis:MISSING_ENTRY"
+    ],
+    "heading_problems": [],
+    "proposals": [],
+    "malformed": [
+      "10:BAD_URL"
+    ]
+  },
+  "failure_heading_level.md": {
+    "readme": "failure_heading_level.md",
+    "exit": 1,
+    "problems": [
+      "Aylien Text Analysis:MISSING_CATEGORY",
+      "Code Detection:MISSING_CATEGORY",
+      "apilayer languagelayer:MISSING_CATEGORY"
+    ],
+    "malformed": [],
+    "heading_problems": [
+      "MISSING_CATEGORY"
+    ],
+    "proposals": []
+  },
+  "success_fenced_row.md": {
+    "readme": "success_fenced_row.md",
+    "problems": [],
+    "malformed": [],
+    "heading_problems": [],
+    "proposals": [],
+    "ordered_after_proposals": true,
+    "not_lines": [
+      10
+    ]
+  }
+}
