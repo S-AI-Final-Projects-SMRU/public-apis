@@ -1,0 +1,7 @@
+{
+  "https://www.calendrier-tempo.fr/api-tempo": {
+    "subject": "EDF Tempo electricity tariff colours and kWh prices, not a calendar",
+    "source": "manual review of the provider's own API documentation",
+    "suggested_category": "Environment"
+  }
+}
