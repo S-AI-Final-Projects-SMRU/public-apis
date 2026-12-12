@@ -1,0 +1,12 @@
+{
+  "python": "3.14.7",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "tools": "standard library only (argparse, re, json, urllib, http.server)",
+  "git": "git version 2.54.0 (Apple Git-157)",
+  "limits": {
+    "max_hops": 5,
+    "total_budget": 18,
+    "timeout_seconds": 10,
+    "concurrency": 1
+  }
+}

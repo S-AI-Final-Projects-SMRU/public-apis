@@ -1,0 +1,162 @@
+{
+  "readme_fixtures": {
+    "finance_success.md": {
+      "problems": [],
+      "lines": {
+        "Marketstack": 11,
+        "Aletheia": 12,
+        "Alpaca": 13
+      },
+      "note_count": 1
+    },
+    "failure_missing_entry.md": {
+      "problems": [
+        "MISSING_ENTRY"
+      ]
+    },
+    "failure_missing_column.md": {
+      "problems": [
+        "BAD_COLUMNS"
+      ]
+    },
+    "failure_extra_filled_column.md": {
+      "problems": [
+        "BAD_COLUMNS"
+      ]
+    },
+    "failure_https_mismatch.md": {
+      "problems": [
+        "HTTPS_COLUMN_MISMATCH"
+      ]
+    },
+    "failure_duplicate_in_finance.md": {
+      "problems": [
+        "DUPLICATE_IN_SECTION"
+      ]
+    }
+  },
+  "scenarios": {
+    "ok_no_redirect": {
+      "outcome": "OK",
+      "hops": 0,
+      "requests": 1
+    },
+    "moved_permanent": {
+      "outcome": "MOVED",
+      "final_url": "https://b.test/new",
+      "hops": 1,
+      "permanent": true
+    },
+    "moved_temporary": {
+      "outcome": "MOVED",
+      "permanent": false
+    },
+    "moved_two_hops_mixed": {
+      "outcome": "MOVED",
+      "hops": 2,
+      "permanent": false,
+      "final_url": "https://c.test/y"
+    },
+    "relative_location": {
+      "outcome": "MOVED",
+      "final_url": "https://a.test/new",
+      "permanent": true
+    },
+    "loop_two_urls": {
+      "outcome": "LOOP"
+    },
+    "loop_self_redirect": {
+      "outcome": "LOOP"
+    },
+    "too_many_redirects": {
+      "outcome": "TOO_MANY_REDIRECTS",
+      "hops": 5
+    },
+    "transient_503": {
+      "outcome": "TRANSIENT"
+    },
+    "transient_429": {
+      "outcome": "TRANSIENT"
+    },
+    "transient_timeout": {
+      "outcome": "TRANSIENT"
+    },
+    "transient_after_redirect": {
+      "outcome": "TRANSIENT",
+      "hops": 1
+    },
+    "login_redirect": {
+      "outcome": "LOGIN_WALL"
+    },
+    "login_401": {
+      "outcome": "LOGIN_WALL"
+    },
+    "forbidden_403": {
+      "outcome": "BLOCKED"
+    },
+    "not_found_404": {
+      "outcome": "BROKEN"
+    },
+    "redirect_without_location": {
+      "outcome": "BROKEN"
+    },
+    "budget_exhausted": {
+      "outcome": "BUDGET_EXHAUSTED",
+      "requests": 2
+    }
+  },
+  "local_server": {
+    "/ok": {
+      "outcome": "OK",
+      "hops": 0
+    },
+    "/moved": {
+      "outcome": "MOVED",
+      "final_url": "{base}/ok",
+      "hops": 1,
+      "permanent": true
+    },
+    "/temp": {
+      "outcome": "MOVED",
+      "final_url": "{base}/ok",
+      "hops": 1,
+      "permanent": false
+    },
+    "/rel": {
+      "outcome": "MOVED",
+      "final_url": "{base}/ok",
+      "hops": 1
+    },
+    "/loop1": {
+      "outcome": "LOOP"
+    },
+    "/chain/0": {
+      "outcome": "TOO_MANY_REDIRECTS",
+      "hops": 5
+    },
+    "/flaky": {
+      "outcome": "TRANSIENT"
+    },
+    "/rate": {
+      "outcome": "TRANSIENT"
+    },
+    "/slow": {
+      "outcome": "TRANSIENT"
+    },
+    "/wall": {
+      "outcome": "LOGIN_WALL"
+    },
+    "/unauth": {
+      "outcome": "LOGIN_WALL"
+    },
+    "/blocked": {
+      "outcome": "BLOCKED"
+    },
+    "/gone": {
+      "outcome": "BROKEN"
+    },
+    "/nolocation": {
+      "outcome": "BROKEN"
+    }
+  }
+}

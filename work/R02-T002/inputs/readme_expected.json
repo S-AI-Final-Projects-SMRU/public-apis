@@ -1,0 +1,36 @@
+{
+  "finance_success.md": {
+    "problems": [],
+    "lines": {
+      "Marketstack": 11,
+      "Aletheia": 12,
+      "Alpaca": 13
+    },
+    "note_count": 1
+  },
+  "failure_missing_entry.md": {
+    "problems": [
+      "MISSING_ENTRY"
+    ]
+  },
+  "failure_missing_column.md": {
+    "problems": [
+      "BAD_COLUMNS"
+    ]
+  },
+  "failure_extra_filled_column.md": {
+    "problems": [
+      "BAD_COLUMNS"
+    ]
+  },
+  "failure_https_mismatch.md": {
+    "problems": [
+      "HTTPS_COLUMN_MISMATCH"
+    ]
+  },
+  "failure_duplicate_in_finance.md": {
+    "problems": [
+      "DUPLICATE_IN_SECTION"
+    ]
+  }
+}
