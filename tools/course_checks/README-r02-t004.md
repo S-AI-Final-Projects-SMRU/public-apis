@@ -42,8 +42,8 @@ evidence record, a move proposal, or a failed self-test assertion.
 |---|---|
 | `success_correct_placement.md` | Correct placement and heading pass; the keyword hint is shown but nothing moves |
 | `failure_wrong_category.md` | An entry under the wrong heading is flagged, with no move proposed without evidence |
-| `success_evidence_move.md` + `evidence_move.json` | A cited subject produces a move proposal awaiting review |
-| `success_evidence_no_subject.md` + `evidence_no_subject.json` | A move without a quoted subject is rejected |
+| `failure_wrong_category.md` + `fixtures/r02-t004/evidence_move.json` | The same misplaced entry, with an evidence record that quotes its subject, produces a move proposal awaiting review |
+| `failure_wrong_category.md` + `fixtures/r02-t004/evidence_no_subject.json` | The same misplaced entry, with an evidence record that has no quoted subject, is rejected |
 | `failure_repeated_heading.md` | A repeated Environment heading is caught |
 | `failure_heading_wrong_level.md` | An Environment heading at level 2 is caught |
 | `failure_index_missing.md` | A heading missing from the Index is caught |
