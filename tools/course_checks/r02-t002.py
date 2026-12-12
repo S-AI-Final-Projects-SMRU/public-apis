@@ -28,6 +28,7 @@ Standard library only, so there is nothing to install.
 
 import argparse
 import json
+from datetime import datetime, timezone
 import platform
 import re
 import shutil
@@ -223,12 +224,24 @@ def resolve(start_url, fetch, budget, max_hops=MAX_HOPS, timeout=TIMEOUT_SECONDS
         return result("BROKEN", f"HTTP {status}")
 
 
+def utc_now():
+    """Observation time as a UTC timestamp, e.g. 2026-12-12T13:10:00Z."""
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def run_live(report, fetch=http_fetch):
     budget = Budget(TOTAL_BUDGET)
+    observed = utc_now()
     out = []
     for e in report["entries"]:
         if e.get("url") and not e["problems"]:
-            out.append(resolve(e["url"], fetch, budget))
+            result = resolve(e["url"], fetch, budget)
+            result["line"] = e.get("line")
+            result["name"] = e.get("name", e["expected_name"])
+            result["observed_at_utc"] = observed
+            result["final_official_url"] = result["final_url"]   # the page the link ends on
+            out.append(result)
+    report["observed_at_utc"] = observed
     report["live"] = out
     report["budget"] = {"limit": budget.limit, "used": budget.used}
     return out
@@ -344,6 +357,15 @@ def self_test():
         for key, want in sc["expect"].items():
             expect(f"[scenario {name}] {key}", res[key] == want, f"expected {want!r}, got {res[key]!r}")
 
+    # 2b. Live report carries a UTC observation date and the final official URL on every result
+    live_rep = parse_readme(FIXTURE_DIR / "finance_success.md")
+    run_live(live_rep, fake_fetch_from({}))
+    stamp_ok = re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", live_rep["observed_at_utc"]) is not None
+    expect("[live report] observed_at_utc is a UTC timestamp", stamp_ok, str(live_rep.get("observed_at_utc")))
+    expect("[live report] every result has observed_at_utc and final_official_url",
+           all(r.get("observed_at_utc") == live_rep["observed_at_utc"] and "final_official_url" in r for r in live_rep["live"]))
+    actual["live_report_fields"] = sorted(live_rep["live"][0].keys()) if live_rep["live"] else []
+
     # 3. The real HTTP fetcher against a local server (timeout, no auto-redirect, relative Location)
     server = ThreadingHTTPServer(("127.0.0.1", 0), _Handler)
     base = f"http://127.0.0.1:{server.server_address[1]}"
@@ -411,6 +433,7 @@ def main():
     parser.add_argument("--readme", default=str(DEFAULT_README), help="README file to check")
     parser.add_argument("--json", action="store_true", help="print the report as JSON")
     parser.add_argument("--live", action="store_true", help="follow the real URLs (needs internet)")
+    parser.add_argument("--save", metavar="FILE", help="with --live, also write the full report (JSON) to FILE")
     parser.add_argument("--self-test", action="store_true", help="run offline tests and save evidence")
     args = parser.parse_args()
 
@@ -423,6 +446,12 @@ def main():
         run_live(report)
         live_failures = sum(1 for r in report["live"] if r["outcome"] in FAILING_OUTCOMES)
 
+    if args.save:
+        if not args.live:
+            parser.error("--save needs --live")
+        Path(args.save).parent.mkdir(parents=True, exist_ok=True)
+        Path(args.save).write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+
     if args.json:
         print(json.dumps(report, indent=2))
     else:
@@ -433,8 +462,9 @@ def main():
         for n in report["notes"]:
             print("NOTE", n)
         for r in report.get("live", []):
-            final = f" -> {r['final_url']}" if r["final_url"] != r["start"] else ""
-            print(f"LIVE {r['outcome']:<18} {r['start']}{final}  ({r['detail']}, {r['requests']} request(s))")
+            final = f" -> {r['final_official_url']}" if r["final_official_url"] != r["start"] else ""
+            print(f"LIVE {r['outcome']:<18} {r['start']}{final}  ({r['detail']}, {r['requests']} request(s), "
+                  f"observed {r['observed_at_utc']})")
         if "budget" in report:
             print(f"LIVE budget used: {report['budget']['used']}/{report['budget']['limit']}")
     return 0 if report_ok(report, live_failures) else 1

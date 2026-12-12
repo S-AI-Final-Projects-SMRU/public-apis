@@ -207,100 +207,114 @@
     "permanent": false,
     "requests": 2
   },
+  "live_report_fields": [
+    "chain",
+    "detail",
+    "final_official_url",
+    "final_url",
+    "hops",
+    "line",
+    "name",
+    "observed_at_utc",
+    "outcome",
+    "permanent",
+    "requests",
+    "start"
+  ],
   "local:/ok": {
     "outcome": "OK",
-    "final_url": "http://127.0.0.1:50740/ok",
+    "final_url": "http://127.0.0.1:49478/ok",
     "hops": 0,
     "permanent": false,
     "requests": 1
   },
   "local:/moved": {
     "outcome": "MOVED",
-    "final_url": "http://127.0.0.1:50740/ok",
+    "final_url": "http://127.0.0.1:49478/ok",
     "hops": 1,
     "permanent": true,
     "requests": 2
   },
   "local:/temp": {
     "outcome": "MOVED",
-    "final_url": "http://127.0.0.1:50740/ok",
+    "final_url": "http://127.0.0.1:49478/ok",
     "hops": 1,
     "permanent": false,
     "requests": 2
   },
   "local:/rel": {
     "outcome": "MOVED",
-    "final_url": "http://127.0.0.1:50740/ok",
+    "final_url": "http://127.0.0.1:49478/ok",
     "hops": 1,
     "permanent": true,
     "requests": 2
   },
   "local:/loop1": {
     "outcome": "LOOP",
-    "final_url": "http://127.0.0.1:50740/loop1",
+    "final_url": "http://127.0.0.1:49478/loop1",
     "hops": 1,
     "permanent": false,
     "requests": 2
   },
   "local:/chain/0": {
     "outcome": "TOO_MANY_REDIRECTS",
-    "final_url": "http://127.0.0.1:50740/chain/5",
+    "final_url": "http://127.0.0.1:49478/chain/5",
     "hops": 5,
     "permanent": false,
     "requests": 6
   },
   "local:/flaky": {
     "outcome": "TRANSIENT",
-    "final_url": "http://127.0.0.1:50740/flaky",
+    "final_url": "http://127.0.0.1:49478/flaky",
     "hops": 0,
     "permanent": false,
     "requests": 1
   },
   "local:/rate": {
     "outcome": "TRANSIENT",
-    "final_url": "http://127.0.0.1:50740/rate",
+    "final_url": "http://127.0.0.1:49478/rate",
     "hops": 0,
     "permanent": false,
     "requests": 1
   },
   "local:/slow": {
     "outcome": "TRANSIENT",
-    "final_url": "http://127.0.0.1:50740/slow",
+    "final_url": "http://127.0.0.1:49478/slow",
     "hops": 0,
     "permanent": false,
     "requests": 1
   },
   "local:/wall": {
     "outcome": "LOGIN_WALL",
-    "final_url": "http://127.0.0.1:50740/account/login?next=/",
+    "final_url": "http://127.0.0.1:49478/account/login?next=/",
     "hops": 0,
     "permanent": false,
     "requests": 1
   },
   "local:/unauth": {
     "outcome": "LOGIN_WALL",
-    "final_url": "http://127.0.0.1:50740/unauth",
+    "final_url": "http://127.0.0.1:49478/unauth",
     "hops": 0,
     "permanent": false,
     "requests": 1
   },
   "local:/blocked": {
     "outcome": "BLOCKED",
-    "final_url": "http://127.0.0.1:50740/blocked",
+    "final_url": "http://127.0.0.1:49478/blocked",
     "hops": 0,
     "permanent": false,
     "requests": 1
   },
   "local:/gone": {
     "outcome": "BROKEN",
-    "final_url": "http://127.0.0.1:50740/gone",
+    "final_url": "http://127.0.0.1:49478/gone",
     "hops": 0,
     "permanent": false,
     "requests": 1
   },
   "local:/nolocation": {
     "outcome": "BROKEN",
-    "final_url": "http://127.0.0.1:50740/nolocation",
+    "final_url": "http://127.0.0.1:49478/nolocation",
     "hops": 0,
     "permanent": false,
     "requests": 1
