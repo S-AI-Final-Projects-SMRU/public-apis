@@ -1,0 +1,20 @@
+OK   line 2284: Screenshotlayer
+OK   line 2286: APITemplate.io
+OK   line 2287: CheetahO
+
+Evidence table
+| Entry | Field | README | Source URL | Observed | Proposed | Status |
+|---|---|---|---|---|---|---|
+| Screenshotlayer | auth | No | https://docs.apilayer.com/screenshotlayer/docs/api-documentation?utm_source=ScreenshotlayerHomePage&utm_medium=Referral | apices | - | NOT VERIFIED |
+| Screenshotlayer | https | Yes | https://docs.apilayer.com/screenshotlayer/docs/api-documentation?utm_source=ScreenshotlayerHomePage&utm_medium=Referral | No | No | CHANGE PROPOSED |
+| Screenshotlayer | cors | Unknown | https://docs.apilayer.com/screenshotlayer/docs/api-documentation?utm_source=ScreenshotlayerHomePage&utm_medium=Referral | Unknown | - | MATCHES |
+| APITemplate.io | auth | apiKey | https://apitemplate.io/docs/getting-started/get-api-key/ | apices | - | NOT VERIFIED |
+| APITemplate.io | https | Yes | https://apitemplate.io/docs/getting-started/get-api-key/ | - | - | NOT VERIFIED |
+| APITemplate.io | cors | Yes | https://apitemplate.io/docs/getting-started/get-api-key/ | - | - | NOT VERIFIED |
+| CheetahO | auth | apiKey | https://cheetaho.com/docs/getting-started/# | apikey | - | NOT VERIFIED |
+| CheetahO | https | Yes | https://cheetaho.com/docs/getting-started/# | - | - | NOT VERIFIED |
+| CheetahO | cors | Unknown | https://cheetaho.com/docs/getting-started/# | - | - | NOT VERIFIED |
+FAIL evidence EVIDENCE_BAD_VALUE:auth (Screenshotlayer): 'apices' is not an accepted auth value
+FAIL evidence EVIDENCE_BAD_VALUE:auth (APITemplate.io): 'apices' is not an accepted auth value
+FAIL evidence EVIDENCE_BAD_VALUE:auth (CheetahO): 'apikey' is not an accepted auth value
+PROPOSAL MANUAL_REVIEW_REQUIRED: Screenshotlayer https: 'Yes' -> 'No' (source: https://docs.apilayer.com/screenshotlayer/docs/api-documentation?utm_source=ScreenshotlayerHomePage&utm_medium=Referral)
