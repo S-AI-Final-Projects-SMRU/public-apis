@@ -1,0 +1,16 @@
+{
+  "https://screenshotlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers": {
+    "source_url": "https://docs.apilayer.com/screenshotlayer/docs/api-documentation?utm_source=ScreenshotlayerHomePage&utm_medium=Referral",
+    "auth": "apices",
+    "https": "No",
+    "cors": "Unknown"
+  },
+  "https://apitemplate.io": {
+    "source_url": "https://apitemplate.io/docs/getting-started/get-api-key/",
+    "auth": "apices"
+  },
+  "https://cheetaho.com/docs/getting-started/": {
+    "source_url": "https://cheetaho.com/docs/getting-started/#",
+    "auth": "apikey"
+  }
+}
