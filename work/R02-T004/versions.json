@@ -1,0 +1,12 @@
+{
+  "python": "3.14.7",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "tools": "standard library only (argparse, re, json, urllib, http.server, hashlib)",
+  "git": "git version 2.54.0 (Apple Git-157)",
+  "limits": {
+    "live_timeout_seconds": 10,
+    "concurrency": 1,
+    "live_entries": 3,
+    "live_read_bytes": 65536
+  }
+}
