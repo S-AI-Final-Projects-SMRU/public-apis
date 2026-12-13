@@ -1,0 +1,133 @@
+{
+  "success_correct_placement.md": {
+    "readme": "success_correct_placement.md",
+    "problems": [],
+    "heading_problems": [],
+    "proposals": [],
+    "needs_evidence": [],
+    "lines": {
+      "AirNow": 20,
+      "BreezoMeter Pollen": 21,
+      "Calendrier Tempo": 22
+    },
+    "categories": {
+      "AirNow": "Environment",
+      "BreezoMeter Pollen": "Environment",
+      "Calendrier Tempo": "Environment"
+    },
+    "hints": {
+      "Calendrier Tempo": [
+        "Calendar"
+      ]
+    }
+  },
+  "failure_wrong_category.md": {
+    "readme": "failure_wrong_category.md",
+    "exit": 1,
+    "problems": [
+      "WRONG_CATEGORY"
+    ],
+    "proposals": [],
+    "needs_evidence": [
+      "Calendrier Tempo"
+    ],
+    "lines": {
+      "AirNow": 21,
+      "BreezoMeter Pollen": 22,
+      "Calendrier Tempo": 12
+    },
+    "categories": {
+      "AirNow": "Environment",
+      "BreezoMeter Pollen": "Environment",
+      "Calendrier Tempo": "Calendar"
+    }
+  },
+  "success_evidence_move.md": {
+    "readme": "failure_wrong_category.md",
+    "evidence": "evidence_move.json",
+    "exit": 1,
+    "problems": [
+      "WRONG_CATEGORY"
+    ],
+    "proposals": [
+      [
+        "Calendrier Tempo",
+        "Calendar",
+        "Environment"
+      ]
+    ],
+    "needs_evidence": []
+  },
+  "success_evidence_no_subject.md": {
+    "readme": "failure_wrong_category.md",
+    "evidence": "evidence_no_subject.json",
+    "exit": 1,
+    "problems": [
+      "WRONG_CATEGORY"
+    ],
+    "evidence_problems": [
+      "EVIDENCE_WITHOUT_SUBJECT"
+    ],
+    "proposals": [],
+    "needs_evidence": [
+      "Calendrier Tempo"
+    ]
+  },
+  "failure_repeated_heading.md": {
+    "readme": "failure_repeated_heading.md",
+    "exit": 1,
+    "heading_problems": [
+      "REPEATED_HEADING"
+    ]
+  },
+  "failure_heading_wrong_level.md": {
+    "readme": "failure_heading_wrong_level.md",
+    "exit": 1,
+    "problems": [
+      "WRONG_CATEGORY"
+    ],
+    "heading_problems": [
+      "HEADING_WRONG_LEVEL"
+    ],
+    "needs_evidence": [
+      "AirNow",
+      "BreezoMeter Pollen",
+      "Calendrier Tempo"
+    ]
+  },
+  "failure_index_missing.md": {
+    "readme": "failure_index_missing.md",
+    "exit": 1,
+    "heading_problems": [
+      "HEADING_NOT_IN_INDEX"
+    ]
+  },
+  "failure_out_of_order.md": {
+    "readme": "failure_out_of_order.md",
+    "exit": 1,
+    "heading_problems": [
+      "HEADING_OUT_OF_ORDER"
+    ]
+  },
+  "failure_missing_entry.md": {
+    "readme": "failure_missing_entry.md",
+    "exit": 1,
+    "problems": [
+      "MISSING_ENTRY"
+    ]
+  },
+  "success_fenced_heading.md": {
+    "readme": "success_fenced_heading.md",
+    "problems": [],
+    "heading_problems": [],
+    "proposals": [],
+    "lines": {
+      "AirNow": 19,
+      "BreezoMeter Pollen": 20,
+      "Calendrier Tempo": 21
+    },
+    "not_lines": [
+      17
+    ]
+  }
+}
