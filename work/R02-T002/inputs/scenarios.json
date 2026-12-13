@@ -1,0 +1,305 @@
+{
+  "ok_no_redirect": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        200,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "OK",
+      "hops": 0,
+      "requests": 1
+    }
+  },
+  "moved_permanent": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        301,
+        "https://b.test/new"
+      ],
+      "https://b.test/new": [
+        200,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "MOVED",
+      "final_url": "https://b.test/new",
+      "hops": 1,
+      "permanent": true
+    }
+  },
+  "moved_temporary": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        302,
+        "https://b.test/tmp"
+      ],
+      "https://b.test/tmp": [
+        200,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "MOVED",
+      "permanent": false
+    }
+  },
+  "moved_two_hops_mixed": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        301,
+        "https://b.test/x"
+      ],
+      "https://b.test/x": [
+        307,
+        "https://c.test/y"
+      ],
+      "https://c.test/y": [
+        200,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "MOVED",
+      "hops": 2,
+      "permanent": false,
+      "final_url": "https://c.test/y"
+    }
+  },
+  "relative_location": {
+    "start": "https://a.test/old",
+    "responses": {
+      "https://a.test/old": [
+        308,
+        "/new"
+      ],
+      "https://a.test/new": [
+        200,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "MOVED",
+      "final_url": "https://a.test/new",
+      "permanent": true
+    }
+  },
+  "loop_two_urls": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        302,
+        "https://a.test/b"
+      ],
+      "https://a.test/b": [
+        302,
+        "https://a.test/"
+      ]
+    },
+    "expect": {
+      "outcome": "LOOP"
+    }
+  },
+  "loop_self_redirect": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        301,
+        "https://a.test/"
+      ]
+    },
+    "expect": {
+      "outcome": "LOOP"
+    }
+  },
+  "too_many_redirects": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        302,
+        "https://a.test/1"
+      ],
+      "https://a.test/1": [
+        302,
+        "https://a.test/2"
+      ],
+      "https://a.test/2": [
+        302,
+        "https://a.test/3"
+      ],
+      "https://a.test/3": [
+        302,
+        "https://a.test/4"
+      ],
+      "https://a.test/4": [
+        302,
+        "https://a.test/5"
+      ],
+      "https://a.test/5": [
+        302,
+        "https://a.test/6"
+      ],
+      "https://a.test/6": [
+        302,
+        "https://a.test/7"
+      ],
+      "https://a.test/7": [
+        302,
+        "https://a.test/8"
+      ],
+      "https://a.test/8": [
+        302,
+        "https://a.test/9"
+      ],
+      "https://a.test/9": [
+        302,
+        "https://a.test/10"
+      ]
+    },
+    "expect": {
+      "outcome": "TOO_MANY_REDIRECTS",
+      "hops": 5
+    }
+  },
+  "transient_503": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        503,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "TRANSIENT"
+    }
+  },
+  "transient_429": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        429,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "TRANSIENT"
+    }
+  },
+  "transient_timeout": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        "ERROR",
+        "TimeoutError: timed out"
+      ]
+    },
+    "expect": {
+      "outcome": "TRANSIENT"
+    }
+  },
+  "transient_after_redirect": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        301,
+        "https://b.test/"
+      ],
+      "https://b.test/": [
+        502,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "TRANSIENT",
+      "hops": 1
+    }
+  },
+  "login_redirect": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        302,
+        "https://a.test/users/sign-in?next=/"
+      ]
+    },
+    "expect": {
+      "outcome": "LOGIN_WALL"
+    }
+  },
+  "login_401": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        401,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "LOGIN_WALL"
+    }
+  },
+  "forbidden_403": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        403,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "BLOCKED"
+    }
+  },
+  "not_found_404": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        404,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "BROKEN"
+    }
+  },
+  "redirect_without_location": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        302,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "BROKEN"
+    }
+  },
+  "budget_exhausted": {
+    "start": "https://a.test/",
+    "responses": {
+      "https://a.test/": [
+        302,
+        "https://a.test/1"
+      ],
+      "https://a.test/1": [
+        302,
+        "https://a.test/2"
+      ],
+      "https://a.test/2": [
+        200,
+        null
+      ]
+    },
+    "expect": {
+      "outcome": "BUDGET_EXHAUSTED",
+      "requests": 2
+    },
+    "budget": 2
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "success_valid_rows.md": {
+    "readme": "success_valid_rows.md",
+    "problems": [],
+    "malformed": [],
+    "lines": {
+      "ADS-B Exchange": 9,
+      "Aether-X Port Congestion": 10,
+      "AirportMiles": 11
+    },
+    "notes": true
+  },
+  "success_unusual_url.md": {
+    "readme": "success_unusual_url.md",
+    "problems": [],
+    "malformed": [],
+    "urls": {
+      "ADS-B Exchange": "https://www.adsbexchange.com/data/",
+      "Aether-X Port Congestion": "https://aether-x-oracle-production.up.railway.app/docs",
+      "AirportMiles": "https://airportmiles.com/api"
+    }
+  },
+  "failure_missing_field.md": {
+    "readme": "failure_missing_field.md",
+    "exit": 1,
+    "problems": [
+      "ADS-B Exchange:MISSING_FIELD:cors"
+    ],
+    "malformed": []
+  },
+  "failure_bad_value.md": {
+    "readme": "failure_bad_value.md",
+    "exit": 1,
+    "problems": [
+      "AirportMiles:BAD_VALUE:auth"
+    ],
+    "malformed": []
+  },
+  "failure_bad_url.md": {
+    "readme": "failure_bad_url.md",
+    "exit": 1,
+    "problems": [
+      "AirportMiles:MISSING_ENTRY"
+    ],
+    "malformed": [
+      "11:BAD_URL (contains whitespace or is empty)"
+    ]
+  },
+  "failure_malformed_rows.md": {
+    "readme": "failure_malformed_rows.md",
+    "exit": 1,
+    "problems": [],
+    "malformed": [
+      "13:BAD_TITLE_SYNTAX",
+      "14:BAD_COLUMNS",
+      "15:BAD_COLUMNS"
+    ]
+  },
+  "failure_missing_entry.md": {
+    "readme": "failure_missing_entry.md",
+    "exit": 1,
+    "problems": [
+      "AirportMiles:MISSING_ENTRY"
+    ],
+    "malformed": []
+  },
+  "success_fenced_row.md": {
+    "readme": "success_fenced_row.md",
+    "problems": [],
+    "malformed": [],
+    "not_lines": [
+      10
+    ]
+  }
+}

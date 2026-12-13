@@ -1,0 +1,25 @@
+{
+  "success_geocoding_rows.md": {
+    "readme": "success_geocoding_rows.md",
+    "problems": {
+      "17NAS": [],
+      "IPstack": [],
+      "ipapi.com": []
+    },
+    "lines": {
+      "17NAS": 9,
+      "IPstack": 10,
+      "ipapi.com": 11
+    }
+  },
+  "failure_missing_entry.md": {
+    "readme": "failure_missing_entry.md",
+    "problems": {
+      "17NAS": [],
+      "IPstack": [
+        "MISSING_ENTRY"
+      ],
+      "ipapi.com": []
+    }
+  }
+}

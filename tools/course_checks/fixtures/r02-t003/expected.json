@@ -1,0 +1,163 @@
+{
+  "success_no_duplicates.md": {
+    "problems": [],
+    "groups": [],
+    "proposals": [],
+    "lines": {
+      "Azure DevOps Health": 7,
+      "Bitrise": 8,
+      "Buddy": 9
+    }
+  },
+  "failure_exact_duplicate.md": {
+    "problems": [],
+    "groups": [
+      {
+        "kind": "EXACT",
+        "lines": [
+          8,
+          13
+        ]
+      }
+    ],
+    "proposals": [
+      [
+        8,
+        13
+      ]
+    ],
+    "lines": {
+      "Azure DevOps Health": 7,
+      "Bitrise": 8,
+      "Buddy": 9
+    }
+  },
+  "failure_normalized_duplicate.md": {
+    "problems": [],
+    "groups": [
+      {
+        "kind": "NORMALIZED",
+        "lines": [
+          8,
+          14
+        ]
+      },
+      {
+        "kind": "NORMALIZED",
+        "lines": [
+          9,
+          13
+        ]
+      },
+      {
+        "kind": "NORMALIZED",
+        "lines": [
+          15,
+          16
+        ]
+      }
+    ],
+    "proposals": [
+      [
+        8,
+        14
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "lines": {
+      "Azure DevOps Health": 7,
+      "Bitrise": 8,
+      "Buddy": 9
+    }
+  },
+  "success_distinct_query_fragment.md": {
+    "problems": [],
+    "groups": [],
+    "proposals": [],
+    "related_pages": 3,
+    "selected": [
+      [
+        "Docs A",
+        "https://example.com/docs#intro"
+      ],
+      [
+        "Docs B",
+        "https://example.com/docs#setup"
+      ],
+      [
+        "Report 1",
+        "https://example.com/report?id=1"
+      ],
+      [
+        "Report 2",
+        "https://example.com/report?id=2"
+      ]
+    ],
+    "lines": {
+      "Docs A": 7,
+      "Docs B": 8,
+      "Report 1": 9,
+      "Report 2": 10
+    },
+    "fields": {
+      "Docs A": {
+        "url": "https://example.com/docs#intro"
+      },
+      "Docs B": {
+        "url": "https://example.com/docs#setup"
+      },
+      "Report 1": {
+        "url": "https://example.com/report?id=1"
+      },
+      "Report 2": {
+        "url": "https://example.com/report?id=2"
+      }
+    }
+  },
+  "success_fenced_duplicate.md": {
+    "problems": [],
+    "groups": [],
+    "proposals": [],
+    "not_lines": [
+      9,
+      18
+    ],
+    "lines": {
+      "Azure DevOps Health": 11,
+      "Bitrise": 12,
+      "Buddy": 13
+    }
+  },
+  "success_cross_section_note.md": {
+    "problems": [],
+    "groups": [],
+    "proposals": [],
+    "notes": 1,
+    "lines": {
+      "Azure DevOps Health": 7,
+      "Bitrise": 8,
+      "Buddy": 9
+    }
+  },
+  "failure_missing_entry.md": {
+    "problems": [
+      "MISSING_ENTRY"
+    ],
+    "groups": [],
+    "proposals": []
+  },
+  "failure_bad_columns.md": {
+    "problems": [
+      "BAD_COLUMNS"
+    ],
+    "groups": [],
+    "proposals": []
+  }
+}

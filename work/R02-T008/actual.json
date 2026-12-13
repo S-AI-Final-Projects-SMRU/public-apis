@@ -1,0 +1,128 @@
+{
+  "success_ordered.md": {
+    "problems": [],
+    "malformed": [],
+    "heading_problems": [],
+    "proposals": [],
+    "lines": {
+      "Code Detection": 12,
+      "apilayer languagelayer": 9,
+      "Aylien Text Analysis": 10
+    },
+    "ordered_after_proposals": true,
+    "exit_code": 0
+  },
+  "failure_out_of_order.md": {
+    "problems": [],
+    "malformed": [],
+    "heading_problems": [],
+    "proposals": [
+      [
+        "Code Detection",
+        "Detect Language"
+      ]
+    ],
+    "lines": {
+      "Code Detection": 9,
+      "apilayer languagelayer": 10,
+      "Aylien Text Analysis": 11
+    },
+    "ordered_after_proposals": true,
+    "exit_code": 1
+  },
+  "failure_malformed_rows.md": {
+    "problems": [],
+    "malformed": [
+      "15:BAD_COLUMNS",
+      "16:BAD_TITLE_SYNTAX"
+    ],
+    "heading_problems": [],
+    "proposals": [],
+    "lines": {
+      "Code Detection": 12,
+      "apilayer languagelayer": 9,
+      "Aylien Text Analysis": 10
+    },
+    "ordered_after_proposals": true,
+    "exit_code": 1
+  },
+  "failure_bad_url.md": {
+    "problems": [
+      "Aylien Text Analysis:MISSING_ENTRY"
+    ],
+    "malformed": [
+      "10:BAD_URL"
+    ],
+    "heading_problems": [],
+    "proposals": [],
+    "lines": {
+      "Code Detection": 12,
+      "apilayer languagelayer": 9,
+      "Aylien Text Analysis": null
+    },
+    "ordered_after_proposals": true,
+    "exit_code": 1
+  },
+  "failure_heading_level.md": {
+    "problems": [
+      "Aylien Text Analysis:MISSING_CATEGORY",
+      "Code Detection:MISSING_CATEGORY",
+      "apilayer languagelayer:MISSING_CATEGORY"
+    ],
+    "malformed": [],
+    "heading_problems": [
+      "MISSING_CATEGORY"
+    ],
+    "proposals": [],
+    "lines": {
+      "Code Detection": null,
+      "apilayer languagelayer": null,
+      "Aylien Text Analysis": null
+    },
+    "ordered_after_proposals": null,
+    "exit_code": 1
+  },
+  "success_fenced_row.md": {
+    "problems": [],
+    "malformed": [],
+    "heading_problems": [],
+    "proposals": [],
+    "lines": {
+      "Code Detection": 15,
+      "apilayer languagelayer": 12,
+      "Aylien Text Analysis": 13
+    },
+    "ordered_after_proposals": true,
+    "exit_code": 0
+  },
+  "README.md": {
+    "problems": [],
+    "malformed": [],
+    "heading_problems": [],
+    "proposals": [
+      [
+        "Code Detection",
+        "Detect Language"
+      ]
+    ],
+    "lines": {
+      "Code Detection": 2741,
+      "apilayer languagelayer": 2742,
+      "Aylien Text Analysis": 2743
+    },
+    "ordered_after_proposals": true,
+    "proposal_details": [
+      {
+        "entry": "Code Detection",
+        "line": 2741,
+        "action": "MOVE",
+        "insert_before_line": 2745,
+        "insert_before": "Detect Language",
+        "insert_after": "Cloudmersive Natural Language Processing",
+        "reason": "alphabetical ordering per section (CONTRIBUTING.md line 91)",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reviewed": false
+      }
+    ]
+  }
+}
