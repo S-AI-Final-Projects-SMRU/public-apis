@@ -1,0 +1,110 @@
+{
+  "success_head_200": {
+    "label": "SUCCESS",
+    "method": "HEAD",
+    "removal": "NONE"
+  },
+  "success_get_after_405": {
+    "label": "SUCCESS",
+    "method": "GET",
+    "removal": "NONE"
+  },
+  "missing_404": {
+    "label": "MISSING_RESOURCE",
+    "method": "HEAD",
+    "removal": "CANDIDATE: manual confirmation required before any removal"
+  },
+  "missing_410_after_405": {
+    "label": "MISSING_RESOURCE",
+    "method": "GET",
+    "removal": "CANDIDATE: manual confirmation required before any removal"
+  },
+  "forbidden_403": {
+    "label": "FORBIDDEN",
+    "method": "HEAD",
+    "removal": "NONE"
+  },
+  "rate_limited_429": {
+    "label": "RATE_LIMITED",
+    "method": "HEAD",
+    "removal": "NONE"
+  },
+  "server_503": {
+    "label": "SERVER_ERROR",
+    "method": "HEAD",
+    "removal": "NONE"
+  },
+  "timeout": {
+    "label": "TIMEOUT",
+    "method": "HEAD",
+    "removal": "NONE"
+  },
+  "dns_failure": {
+    "label": "DNS_FAILURE",
+    "method": "HEAD",
+    "removal": "NONE"
+  },
+  "connection_refused": {
+    "label": "CONNECTION_ERROR",
+    "method": "HEAD",
+    "removal": "NONE"
+  },
+  "unexpected_418": {
+    "label": "UNEXPECTED_STATUS",
+    "method": "HEAD",
+    "removal": "NONE"
+  },
+  "success_geocoding_rows.md": {
+    "lines": {
+      "17NAS": 9,
+      "IPstack": 10,
+      "ipapi.com": 11
+    },
+    "problems": {
+      "17NAS": [],
+      "IPstack": [],
+      "ipapi.com": []
+    }
+  },
+  "failure_missing_entry.md": {
+    "lines": {
+      "17NAS": 9,
+      "IPstack": null,
+      "ipapi.com": 11
+    },
+    "problems": {
+      "17NAS": [],
+      "IPstack": [
+        "MISSING_ENTRY"
+      ],
+      "ipapi.com": []
+    }
+  },
+  "live:missing_404": [
+    "MISSING_RESOURCE",
+    "MISSING_RESOURCE",
+    "MISSING_RESOURCE"
+  ],
+  "live:timeout": [
+    "TIMEOUT",
+    "TIMEOUT",
+    "TIMEOUT"
+  ],
+  "live:dns": [
+    "DNS_FAILURE",
+    "DNS_FAILURE",
+    "DNS_FAILURE"
+  ],
+  "local:/ok": "SUCCESS",
+  "local:/missing": "MISSING_RESOURCE",
+  "local:/limited": "RATE_LIMITED",
+  "local:/forbidden": "FORBIDDEN",
+  "local:/server": "SERVER_ERROR",
+  "local:/nohead": "SUCCESS",
+  "local:/slow": "TIMEOUT",
+  "README.md": {
+    "17NAS": 1553,
+    "IPstack": 1554,
+    "ipapi.com": 1555
+  }
+}
