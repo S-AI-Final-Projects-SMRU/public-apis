@@ -1,0 +1,29 @@
+{
+    "https://graphql.bitquery.io/ide": {
+        "source_url": "https://docs.bitquery.io/",
+        "checked_on": "2026-12-13",
+        "auth": "apiKey",
+        "registration": "required",
+        "payment": "free",
+        "environment": "none",
+        "quote": "Query, stream and share blockchain data: trades, transfers, balances, holders, prices and the mempool"
+    },
+    "https://dev.blockscout.com/": {
+        "source_url": "https://docs.blockscout.com/devs/blockscout-api",
+        "checked_on": "2026-12-13",
+        "auth": "apiKey",
+        "registration": "required",
+        "payment": "free",
+        "environment": "none",
+        "quote": "One account, one API key, dozens of mainnets and testnets — with the same endpoint structure you already know."
+    },
+    "https://chain.link/developer-resources": {
+        "source_url": "https://docs.chain.link/",
+        "checked_on": "2026-12-13",
+        "auth": "No",
+        "registration": "Not required",
+        "payment": "free",
+        "environment": "none",
+        "quote": "Build secure cross-chain applications with more control."
+    }
+}

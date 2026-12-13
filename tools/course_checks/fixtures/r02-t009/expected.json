@@ -1,0 +1,139 @@
+{
+  "success_all_verified.md": {
+    "readme": "success_all_verified.md",
+    "evidence": "evidence_all_verified.json",
+    "problems": [],
+    "credentials": [],
+    "proposals": [],
+    "table": [
+      [
+        "Bitquery",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Bitquery",
+        "registration",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "environment",
+        "VERIFIED"
+      ]
+    ],
+    "lines": {
+      "Bitquery": 9,
+      "Blockscout": 10,
+      "Chainlink": 11
+    }
+  },
+  "failure_auth_mismatch.md": {
+    "readme": "failure_auth_mismatch.md",
+    "evidence": "evidence_mismatch.json",
+    "exit": 1,
+    "problems": [],
+    "credentials": [],
+    "proposals": [
+      [
+        "Chainlink",
+        "auth",
+        "No",
+        "apiKey"
+      ]
+    ]
+  },
+  "failure_credential.md": {
+    "readme": "failure_credential.md",
+    "evidence": "evidence_credential.json",
+    "exit": 1,
+    "problems": [],
+    "credentials": [
+      "evidence file"
+    ],
+    "proposals": []
+  },
+  "success_unverified.md": {
+    "readme": "success_unverified.md",
+    "evidence": "evidence_unverified.json",
+    "problems": [],
+    "credentials": [],
+    "proposals": [],
+    "table": [
+      [
+        "Bitquery",
+        "auth",
+        "UNVERIFIED"
+      ],
+      [
+        "Bitquery",
+        "registration",
+        "UNVERIFIED"
+      ],
+      [
+        "Bitquery",
+        "payment",
+        "UNVERIFIED"
+      ],
+      [
+        "Bitquery",
+        "environment",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "auth",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "registration",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "payment",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "environment",
+        "UNVERIFIED"
+      ],
+      [
+        "Chainlink",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "registration",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "environment",
+        "VERIFIED"
+      ]
+    ]
+  },
+  "failure_missing_entry.md": {
+    "readme": "failure_missing_entry.md",
+    "exit": 1,
+    "problems": [
+      "Chainlink:MISSING_ENTRY"
+    ],
+    "credentials": [],
+    "proposals": []
+  }
+}

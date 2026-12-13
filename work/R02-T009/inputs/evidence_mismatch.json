@@ -1,0 +1,29 @@
+{
+  "https://graphql.bitquery.io/ide": {
+    "source_url": "https://docs.bitquery.io/docs/authorisation/how-to-generate/",
+    "checked_on": "2026-12-13",
+    "auth": "apiKey",
+    "registration": "required",
+    "payment": "free tier",
+    "environment": "none",
+    "quote": "An access token (API key) is needed to call the API"
+  },
+  "https://dev.blockscout.com/": {
+    "source_url": "https://docs.blockscout.com/devs/apis",
+    "checked_on": "2026-12-13",
+    "auth": "apiKey",
+    "registration": "required",
+    "payment": "free",
+    "environment": "none",
+    "quote": "API key required for requests"
+  },
+  "https://chain.link/developer-resources": {
+    "source_url": "https://docs.chain.link/",
+    "checked_on": "2026-12-13",
+    "auth": "apiKey",
+    "registration": "not required",
+    "payment": "free",
+    "environment": "none",
+    "quote": "Developer resources are publicly available"
+  }
+}
