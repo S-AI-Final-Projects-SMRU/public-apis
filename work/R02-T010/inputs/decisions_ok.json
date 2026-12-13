@@ -1,0 +1,13 @@
+{
+  "https://www.eventbrite.com/platform/api/": {
+    "decision": "change",
+    "field": "auth",
+    "to": "No",
+    "reason": "the docs say the search needs no login",
+    "reviewer_source": "https://www.eventbrite.com/platform/api/"
+  },
+  "https://findlocal.community/docs": {
+    "decision": "keep",
+    "reason": "no decision needed"
+  }
+}

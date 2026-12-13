@@ -1,0 +1,8 @@
+{
+  "https://www.eventbrite.com/platform/api/": {
+    "decision": "change",
+    "field": "auth",
+    "to": "No",
+    "reason": "unsourced"
+  }
+}

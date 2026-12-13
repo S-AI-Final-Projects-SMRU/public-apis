@@ -1,0 +1,79 @@
+{
+  "README.md": {
+    "Eventbrite": 1244,
+    "FindLocal": 1245,
+    "SeatGeek": 1248
+  },
+  "failure_bad_value.md": {
+    "decision_problems": [],
+    "exit_code": 1,
+    "lines": {
+      "Eventbrite": 9,
+      "FindLocal": 10,
+      "SeatGeek": 12
+    },
+    "problems": [
+      "SeatGeek:BAD_VALUE:auth"
+    ],
+    "recommendations": 0
+  },
+  "failure_change_without_source.md": {
+    "decision_problems": [
+      "CHANGE_WITHOUT_SOURCE"
+    ],
+    "exit_code": 1,
+    "lines": {
+      "Eventbrite": 9,
+      "FindLocal": 10,
+      "SeatGeek": 12
+    },
+    "problems": [],
+    "recommendations": 0
+  },
+  "failure_missing_entry.md": {
+    "decision_problems": [],
+    "exit_code": 1,
+    "lines": {
+      "Eventbrite": 9,
+      "FindLocal": null,
+      "SeatGeek": 11
+    },
+    "problems": [
+      "FindLocal:MISSING_ENTRY"
+    ],
+    "recommendations": 0
+  },
+  "success_fenced_row.md": {
+    "decision_problems": [],
+    "exit_code": 0,
+    "lines": {
+      "Eventbrite": 12,
+      "FindLocal": 13,
+      "SeatGeek": 15
+    },
+    "problems": [],
+    "recommendations": 0
+  },
+  "success_recorded_decision.md": {
+    "decision_problems": [],
+    "exit_code": 0,
+    "lines": {
+      "Eventbrite": 9,
+      "FindLocal": 10,
+      "SeatGeek": 12
+    },
+    "problems": [],
+    "recommendations": 2
+  },
+  "success_report.md": {
+    "decision_problems": [],
+    "exit_code": 0,
+    "lines": {
+      "Eventbrite": 9,
+      "FindLocal": 10,
+      "SeatGeek": 12
+    },
+    "problems": [],
+    "recommendations": 0
+  }
+}

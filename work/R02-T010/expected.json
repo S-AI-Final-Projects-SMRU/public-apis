@@ -1,0 +1,57 @@
+{
+  "success_report.md": {
+    "readme": "success_report.md",
+    "problems": [],
+    "decision_problems": [],
+    "recommendations": 0,
+    "lines": {
+      "Eventbrite": 9,
+      "FindLocal": 10,
+      "SeatGeek": 12
+    }
+  },
+  "success_recorded_decision.md": {
+    "readme": "success_report.md",
+    "decisions": "decisions_ok.json",
+    "problems": [],
+    "decision_problems": [],
+    "recommendations": 2
+  },
+  "failure_bad_value.md": {
+    "readme": "failure_bad_value.md",
+    "exit": 1,
+    "problems": [
+      "SeatGeek:BAD_VALUE:auth"
+    ],
+    "decision_problems": [],
+    "recommendations": 0
+  },
+  "failure_missing_entry.md": {
+    "readme": "failure_missing_entry.md",
+    "exit": 1,
+    "problems": [
+      "FindLocal:MISSING_ENTRY"
+    ],
+    "decision_problems": [],
+    "recommendations": 0
+  },
+  "failure_change_without_source.md": {
+    "readme": "success_report.md",
+    "decisions": "decisions_no_source.json",
+    "exit": 1,
+    "problems": [],
+    "decision_problems": [
+      "CHANGE_WITHOUT_SOURCE"
+    ],
+    "recommendations": 0
+  },
+  "success_fenced_row.md": {
+    "readme": "success_fenced_row.md",
+    "problems": [],
+    "decision_problems": [],
+    "recommendations": 0,
+    "not_lines": [
+      10
+    ]
+  }
+}
