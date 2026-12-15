@@ -1,0 +1,17 @@
+{
+    "https://www.eventbrite.com/platform/api/": {
+        "decision": "keep",
+        "reason": "Get a private token for our own account or authorize other users via server-side.",
+        "reviewer_source": "https://www.eventbrite.com/platform/new/api/"
+    },
+    "https://findlocal.community/docs": {
+        "decision": "keep",
+        "reason": "A web service that lets developers fetch local event data for their own apps or websites.",
+        "reviewer_source": "https://findlocal.community/docs#description/introduction"
+    },
+    "https://platform.seatgeek.com/": {
+        "decision": "keep",
+        "reason": "This page says login.",
+        "reviewer_source": "https://developer.seatgeek.com/login"
+    }
+}
