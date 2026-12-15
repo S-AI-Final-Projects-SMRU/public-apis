@@ -1,0 +1,29 @@
+{
+  "https://graphql.bitquery.io/ide": {
+    "source_url": "",
+    "checked_on": "2026-12-13",
+    "auth": "apiKey",
+    "registration": "required",
+    "payment": "free tier",
+    "environment": "",
+    "quote": "An access token is needed"
+  },
+  "https://dev.blockscout.com/": {
+    "source_url": "https://docs.blockscout.com/devs/apis",
+    "checked_on": "2026-12-13",
+    "auth": "apiKey",
+    "registration": "required",
+    "payment": "",
+    "environment": "none",
+    "quote": ""
+  },
+  "https://chain.link/developer-resources": {
+    "source_url": "https://docs.chain.link/",
+    "checked_on": "2026-12-13",
+    "auth": "No",
+    "registration": "not required",
+    "payment": "free",
+    "environment": "none",
+    "quote": "Developer resources are publicly available"
+  }
+}

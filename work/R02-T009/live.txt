@@ -1,0 +1,22 @@
+OK   line 358: Bitquery | README Auth: apiKey
+OK   line 359: Blockscout | README Auth: apiKey
+OK   line 360: Chainlink | README Auth: No
+
+Access claims
+| Entry | Claim | Value | Source | Checked on | Status |
+|---|---|---|---|---|---|
+| Bitquery | auth | - | - | - | UNVERIFIED |
+| Bitquery | registration | - | - | - | UNVERIFIED |
+| Bitquery | payment | - | - | - | UNVERIFIED |
+| Bitquery | environment | - | - | - | UNVERIFIED |
+| Blockscout | auth | - | - | - | UNVERIFIED |
+| Blockscout | registration | - | - | - | UNVERIFIED |
+| Blockscout | payment | - | - | - | UNVERIFIED |
+| Blockscout | environment | - | - | - | UNVERIFIED |
+| Chainlink | auth | - | - | - | UNVERIFIED |
+| Chainlink | registration | - | - | - | UNVERIFIED |
+| Chainlink | payment | - | - | - | UNVERIFIED |
+| Chainlink | environment | - | - | - | UNVERIFIED |
+LIVE line 358: UNVERIFIED (HTTP 302: not conclusive) observed 2026-12-13T16:56:26Z  -> no action
+LIVE line 359: RESPONDS (HTTP 200 without credentials) observed 2026-12-13T16:56:27Z  -> no action
+LIVE line 360: UNVERIFIED (HTTP 301: not conclusive) observed 2026-12-13T16:56:27Z  -> no action

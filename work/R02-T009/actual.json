@@ -1,0 +1,392 @@
+{
+  "success_all_verified.md": {
+    "problems": [],
+    "credentials": [],
+    "proposals": [],
+    "table": [
+      [
+        "Bitquery",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Bitquery",
+        "environment",
+        "VERIFIED"
+      ],
+      [
+        "Bitquery",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Bitquery",
+        "registration",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "environment",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "registration",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "environment",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "registration",
+        "VERIFIED"
+      ]
+    ],
+    "lines": {
+      "Bitquery": 9,
+      "Blockscout": 10,
+      "Chainlink": 11
+    },
+    "exit_code": 0
+  },
+  "failure_auth_mismatch.md": {
+    "problems": [],
+    "credentials": [],
+    "proposals": [
+      [
+        "Chainlink",
+        "auth",
+        "No",
+        "apiKey"
+      ]
+    ],
+    "table": [
+      [
+        "Bitquery",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Bitquery",
+        "environment",
+        "VERIFIED"
+      ],
+      [
+        "Bitquery",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Bitquery",
+        "registration",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "environment",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "registration",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "environment",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "registration",
+        "VERIFIED"
+      ]
+    ],
+    "lines": {
+      "Bitquery": 9,
+      "Blockscout": 10,
+      "Chainlink": 11
+    },
+    "exit_code": 1
+  },
+  "failure_credential.md": {
+    "problems": [],
+    "credentials": [
+      "evidence file"
+    ],
+    "proposals": [],
+    "table": [
+      [
+        "Bitquery",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Bitquery",
+        "environment",
+        "VERIFIED"
+      ],
+      [
+        "Bitquery",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Bitquery",
+        "registration",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "environment",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Blockscout",
+        "registration",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "environment",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "registration",
+        "VERIFIED"
+      ]
+    ],
+    "lines": {
+      "Bitquery": 9,
+      "Blockscout": 10,
+      "Chainlink": 11
+    },
+    "exit_code": 1
+  },
+  "success_unverified.md": {
+    "problems": [],
+    "credentials": [],
+    "proposals": [],
+    "table": [
+      [
+        "Bitquery",
+        "auth",
+        "UNVERIFIED"
+      ],
+      [
+        "Bitquery",
+        "environment",
+        "UNVERIFIED"
+      ],
+      [
+        "Bitquery",
+        "payment",
+        "UNVERIFIED"
+      ],
+      [
+        "Bitquery",
+        "registration",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "auth",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "environment",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "payment",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "registration",
+        "UNVERIFIED"
+      ],
+      [
+        "Chainlink",
+        "auth",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "environment",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "payment",
+        "VERIFIED"
+      ],
+      [
+        "Chainlink",
+        "registration",
+        "VERIFIED"
+      ]
+    ],
+    "lines": {
+      "Bitquery": 9,
+      "Blockscout": 10,
+      "Chainlink": 11
+    },
+    "exit_code": 0
+  },
+  "failure_missing_entry.md": {
+    "problems": [
+      "Chainlink:MISSING_ENTRY"
+    ],
+    "credentials": [],
+    "proposals": [],
+    "table": [
+      [
+        "Bitquery",
+        "auth",
+        "UNVERIFIED"
+      ],
+      [
+        "Bitquery",
+        "environment",
+        "UNVERIFIED"
+      ],
+      [
+        "Bitquery",
+        "payment",
+        "UNVERIFIED"
+      ],
+      [
+        "Bitquery",
+        "registration",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "auth",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "environment",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "payment",
+        "UNVERIFIED"
+      ],
+      [
+        "Blockscout",
+        "registration",
+        "UNVERIFIED"
+      ]
+    ],
+    "lines": {
+      "Bitquery": 9,
+      "Blockscout": 10,
+      "Chainlink": null
+    },
+    "exit_code": 1
+  },
+  "live:responds": [
+    "RESPONDS",
+    "RESPONDS",
+    "RESPONDS"
+  ],
+  "live:refuses": [
+    "REFUSES_ANONYMOUS",
+    "REFUSES_ANONYMOUS",
+    "REFUSES_ANONYMOUS"
+  ],
+  "live:login_redirect": [
+    "LOGIN_REDIRECT",
+    "LOGIN_REDIRECT",
+    "LOGIN_REDIRECT"
+  ],
+  "live:timeout": [
+    "UNVERIFIED",
+    "UNVERIFIED",
+    "UNVERIFIED"
+  ],
+  "live:not_found": [
+    "UNVERIFIED",
+    "UNVERIFIED",
+    "UNVERIFIED"
+  ],
+  "local:/open": "RESPONDS",
+  "local:/needs-account": "REFUSES_ANONYMOUS",
+  "local:/gated": "LOGIN_REDIRECT",
+  "local:/missing": "UNVERIFIED",
+  "README.md": {
+    "Bitquery": 358,
+    "Blockscout": 359,
+    "Chainlink": 360
+  }
+}

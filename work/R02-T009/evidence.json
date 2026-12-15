@@ -1,0 +1,29 @@
+{
+    "https://graphql.bitquery.io/ide": {
+        "source_url": "https://docs.bitquery.io/",
+        "checked_on": "2026-12-13",
+        "auth": "apiKey",
+        "registration": "required",
+        "payment": "free",
+        "environment": "none",
+        "quote": "Query and stream historical and real-time blockchain data through GraphQL, WebSocket, Kafka, MCP and cloud exports — one schema, many interfaces."
+    },
+    "https://dev.blockscout.com/": {
+        "source_url": "https://docs.blockscout.com/devs/blockscout-api",
+        "checked_on": "2026-12-13",
+        "auth": "apiKey",
+        "registration": "required",
+        "payment": "free",
+        "environment": "none",
+        "quote": "Our Universal Blockscout API is now available, and per-instance API support has been deprecated."
+    },
+    "https://chain.link/developer-resources": {
+        "source_url": "https://docs.chain.link/",
+        "checked_on": "2026-12-13",
+        "auth": "No",
+        "registration": "Not required",
+        "payment": "free",
+        "environment": "none",
+        "quote": "CCIP 2.0 is now live. Build secure cross-chain applications with more control."
+    }
+}

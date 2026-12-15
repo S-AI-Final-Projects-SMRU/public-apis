@@ -1,0 +1,19 @@
+OK   line 358: Bitquery | README Auth: apiKey
+OK   line 359: Blockscout | README Auth: apiKey
+OK   line 360: Chainlink | README Auth: No
+
+Access claims
+| Entry | Claim | Value | Source | Checked on | Status |
+|---|---|---|---|---|---|
+| Bitquery | auth | apiKey | https://docs.bitquery.io/ | 2026-12-13 | VERIFIED |
+| Bitquery | registration | required | https://docs.bitquery.io/ | 2026-12-13 | VERIFIED |
+| Bitquery | payment | free | https://docs.bitquery.io/ | 2026-12-13 | VERIFIED |
+| Bitquery | environment | none | https://docs.bitquery.io/ | 2026-12-13 | VERIFIED |
+| Blockscout | auth | apiKey | https://docs.blockscout.com/devs/blockscout-api | 2026-12-13 | VERIFIED |
+| Blockscout | registration | required | https://docs.blockscout.com/devs/blockscout-api | 2026-12-13 | VERIFIED |
+| Blockscout | payment | free | https://docs.blockscout.com/devs/blockscout-api | 2026-12-13 | VERIFIED |
+| Blockscout | environment | none | https://docs.blockscout.com/devs/blockscout-api | 2026-12-13 | VERIFIED |
+| Chainlink | auth | No | https://docs.chain.link/ | 2026-12-13 | VERIFIED |
+| Chainlink | registration | Not required | https://docs.chain.link/ | 2026-12-13 | VERIFIED |
+| Chainlink | payment | free | https://docs.chain.link/ | 2026-12-13 | VERIFIED |
+| Chainlink | environment | none | https://docs.chain.link/ | 2026-12-13 | VERIFIED |
